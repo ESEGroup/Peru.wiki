@@ -2,8 +2,6 @@
 
 ##Equipe: Peru - Painel Digital
 
-### Planilha com planejamento das releases: https://docs.google.com/a/poli.ufrj.br/spreadsheets/d/1G5N2BQnFLi9vECd-AhOsedd-pQnFjUynyBmo4rXkm8c/edit?usp=sharing
-
 Nome|Email|Telefone
 --------------------------- | -------------------------------- | -----------------------------
 Anderson de Souza | anderson.barbosa@poli.ufrj.br | (24) 99237-7964
@@ -13,6 +11,8 @@ Luis Octávio | luisdcosta@poli.ufrj.br | (21) 98858-8883
 Renan Basilio | renanbasilio@poli.ufrj.br | (21) 98286-5326
 
 ##Diretrizes
+
+### Planilha com planejamento das releases: https://docs.google.com/a/poli.ufrj.br/spreadsheets/d/1G5N2BQnFLi9vECd-AhOsedd-pQnFjUynyBmo4rXkm8c/edit?usp=sharing
 
 ###Git Branchs
 ![Git Branches](http://nvie.com/img/git-model@2x.png)
