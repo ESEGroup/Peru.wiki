@@ -14,6 +14,7 @@ Renan Basilio | renanbasilio@poli.ufrj.br | (21) 98286-5326
 
 ### Planilha com planejamento das releases: https://docs.google.com/a/poli.ufrj.br/spreadsheets/d/1G5N2BQnFLi9vECd-AhOsedd-pQnFjUynyBmo4rXkm8c/edit?usp=sharing
 
+### Apresentacao do trabalho https://docs.google.com/a/poli.ufrj.br/presentation/d/1J3qWxEPSiB4oAVlk3bftCRJfJWK2HAJ5DGkMIQhua_c/edit?usp=sharing
 ###Git Branchs
 ![Git Branches](http://nvie.com/img/git-model@2x.png)
 
